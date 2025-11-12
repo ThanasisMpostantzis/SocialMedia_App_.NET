@@ -7,4 +7,15 @@
     <RootNamespace>SocialMedia_App</RootNamespace>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Compile Remove="Views\Shared\NewFolder1\**" />
+    <Compile Remove="Views\Shared\NewFolder2\**" />
+    <Content Remove="Views\Shared\NewFolder1\**" />
+    <Content Remove="Views\Shared\NewFolder2\**" />
+    <EmbeddedResource Remove="Views\Shared\NewFolder1\**" />
+    <EmbeddedResource Remove="Views\Shared\NewFolder2\**" />
+    <None Remove="Views\Shared\NewFolder1\**" />
+    <None Remove="Views\Shared\NewFolder2\**" />
+  </ItemGroup>
+
 </Project>
